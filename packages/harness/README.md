@@ -19,3 +19,5 @@ PixPeek takes over PNG, JPEG, GIF, WebP, BMP, ICO and SVG as well. The built-in 
 Decoders: the browser itself, ImageMagick compiled to WebAssembly without HEIC (LibRaw, libjxl, OpenEXR, libtiff and others) and PDF.js. Licenses are in `THIRD_PARTY_NOTICES.txt`.
 
 https://zhiyuanv.com/pixpeek.html
+
+To see the built-in sample first, click “+” in the right sidebar and pick the **PixPeek** card.

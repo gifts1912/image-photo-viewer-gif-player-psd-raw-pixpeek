@@ -19,3 +19,5 @@ PNG、JPEG、GIF、WebP、BMP、ICO、SVG 也由 PixPeek 打开；想用自带�
 解码用的是浏览器自身、编译成 WebAssembly 且不含 HEIC 的 ImageMagick（含 LibRaw、libjxl、OpenEXR、libtiff 等）和 PDF.js。许可证见 `THIRD_PARTY_NOTICES.txt`。
 
 https://zhiyuanv.com/pixpeek.html
+
+点右侧栏的“+”，再点 **PixPeek** 卡片，可以先看内置示例。
