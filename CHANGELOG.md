@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (2026-12-28)
+
+- Keep image inspection tools available after workspace changes in DeepSeek Harness.
+
 ## 0.1.2 (2026-12-26)
 
 - Billing & Account UI: Remove legacy 7-day refund copy and in-plugin refund button across web panels, paywall banners, and skill guides.
