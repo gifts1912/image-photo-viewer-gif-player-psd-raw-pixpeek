@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (2026-12-28)
+
+- Recognize PNG, JPEG, GIF and WebP data in mislabeled files handled by the advanced image decoder. Display the detected format after a successful retry.
+
 ## 0.1.3 (2026-12-28)
 
 - Keep image inspection tools available after workspace changes in DeepSeek Harness.
