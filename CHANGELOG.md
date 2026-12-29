@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 (2026-12-29)
+
+- Recheck images being written before reporting a failure. Recognize mislabeled raster images and preview SVG files missing their default namespace.
+
 ## 0.1.5 (2026-12-29)
 
 - Retry a temporarily occupied tool name once during a DeepSeek Harness reload and cancel pending registration when the workspace closes.
