@@ -12,7 +12,7 @@ dsh plugin --profile web add dsh-image-photo-viewer-gif-player-psd-raw-pixpeek
 
 Desktop app: replace `web` with `desktop`, or search for `PixPeek` in the plugin market.
 
-## What it does
+## Features
 
 Click an image file in DeepSeek Harness and it opens in the right sidebar, including formats the built-in preview cannot show. Free.
 
@@ -33,6 +33,14 @@ PixPeek takes over PNG, JPEG, GIF, WebP, BMP, ICO and SVG as well. The built-in 
 Decoders: the browser itself, ImageMagick compiled to WebAssembly without HEIC (LibRaw, libjxl, OpenEXR, libtiff and others) and PDF.js. Licenses are in `THIRD_PARTY_NOTICES.txt`.
 
 https://zhiyuanv.com/pixpeek.html
+
+## Example
+
+Click any `.psd`, `.tif`, `.avif`, `.jxl`, `.cr3`, `.dng`, or `.gif` file in DeepSeek Harness to inspect it in the right sidebar with frame-by-frame GIF stepping and EXIF details, or install on the desktop profile:
+
+```bash
+dsh plugin --profile desktop add dsh-image-photo-viewer-gif-player-psd-raw-pixpeek
+```
 
 ## Rebuilding the image decoder
 
