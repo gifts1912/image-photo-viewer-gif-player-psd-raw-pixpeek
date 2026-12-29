@@ -1,6 +1,6 @@
 {
   "name": "dsh-image-photo-viewer-gif-player-psd-raw-pixpeek",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Image viewer and GIF player: image preview for PSD, TIFF, AVIF, JPEG XL, camera RAW, PNG, JPG and WebP in the sidebar. A photo viewer, PSD viewer and RAW viewer. Step GIF and APNG frame by frame. Zoom, rotate, EXIF. Decoded locally.",
   "homepage": "https://zhiyuanv.com/pixpeek.html",
   "repository": {

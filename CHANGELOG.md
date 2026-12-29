@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.8 (2026-12-29)
+
+- Recheck files during writes and handle mislabeled images. Reduce memory use during image switching. Oversized animations decoded in WebAssembly show a first-frame preview.
+- 改进写入中图片和错名文件的识别，减少切图内存占用。使用 WebAssembly 解码的超大动图会提示并显示首帧。
+
 ## 0.1.7 (2026-12-29)
 
 - Try PixPeek with 5 files for free. Unlock lifetime access for ¥19.9 with a one-time payment. Built-in demos do not count.
