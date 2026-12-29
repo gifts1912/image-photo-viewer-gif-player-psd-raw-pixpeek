@@ -1,6 +1,6 @@
 # Image Viewer & GIF Player · PixPeek
 
-Image viewer and GIF player: image preview for PSD, TIFF, AVIF, JPEG XL, camera RAW, PNG, JPG and WebP in the sidebar. A photo viewer, PSD viewer and RAW viewer. Step GIF and APNG frame by frame. Zoom, rotate, EXIF. Free; decoded locally.
+Image viewer and GIF player: image preview for PSD, TIFF, AVIF, JPEG XL, camera RAW, PNG, JPG and WebP in the sidebar. A photo viewer, PSD viewer and RAW viewer. Step GIF and APNG frame by frame. Zoom, rotate, EXIF. Decoded locally.
 
 ![PixPeek in the DeepSeek Harness sidebar](packages/harness/screenshots/02-gif-en.png)
 
@@ -14,7 +14,7 @@ Desktop app: replace `web` with `desktop`, or search for `PixPeek` in the plugin
 
 ## Features
 
-Click an image file in DeepSeek Harness and it opens in the right sidebar, including formats the built-in preview cannot show. Free.
+Click an image file in DeepSeek Harness and it opens in the right sidebar, including formats the built-in preview cannot show. Try 5 files for free, then pay ¥19.9 once for lifetime access. Built-in examples do not count.
 
 - **Formats**: PSD/PSB, TIFF, AVIF, JPEG XL, camera RAW (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF and more), TGA, DDS, OpenEXR, Radiance HDR, JPEG 2000, QOI, PCX, PNM, plus PNG, JPEG, GIF, WebP, BMP, ICO and SVG. Illustrator `.ai` files saved with PDF compatibility open page by page.
 - **Animations**: GIF, APNG and animated WebP play with pause, frame-by-frame stepping, a frame slider and 0.25x to 4x speed. The frame count and duration are shown.
@@ -48,13 +48,13 @@ dsh plugin --profile desktop add dsh-image-photo-viewer-gif-player-psd-raw-pixpe
 
 ## 图片查看器与动图播放 · PixPeek
 
-图片查看器与动图播放：看图软件式的图片预览与照片查看，支持PSD查看、TIFF、AVIF、JPEG XL、相机RAW照片和PNG、JPG、WebP。GIF逐帧播放、暂停、调速，可缩放、旋转、EXIF查看。免费，本机解码不上传。
+图片查看器与动图播放：看图软件式的图片预览与照片查看，支持PSD查看、TIFF、AVIF、JPEG XL、相机RAW照片和PNG、JPG、WebP。GIF逐帧播放、暂停、调速，可缩放、旋转、EXIF查看。本机解码不上传。
 
 ![DeepSeek Harness 侧栏里的 PixPeek](packages/harness/screenshots/01-gif-zh.png)
 
 安装：`dsh plugin --profile web add dsh-image-photo-viewer-gif-player-psd-raw-pixpeek`（桌面版把 `web` 换成 `desktop`，或在插件市场搜索 PixPeek）。
 
-在 DeepSeek Harness 里点一个图片文件，右侧栏就把它打开，包括自带预览看不了的格式。免费。
+在 DeepSeek Harness 里点一个图片文件，右侧栏就把它打开，包括自带预览看不了的格式。免费试用 5 次，之后一次支付 ¥19.9 开通终身会员，不自动续费。内置示例不计次。
 
 - **格式**：PSD/PSB、TIFF、AVIF、JPEG XL、相机 RAW（CR2、CR3、NEF、ARW、DNG、RAF、ORF、RW2、PEF 等）、TGA、DDS、OpenEXR、Radiance HDR、JPEG 2000、QOI、PCX、PNM，以及 PNG、JPEG、GIF、WebP、BMP、ICO、SVG。Illustrator 的 `.ai` 文件（保存时勾了“创建 PDF 兼容文件”的）可以逐页看。
 - **动图**：GIF、APNG、动态 WebP 可以暂停、逐帧、拖到任意一帧，0.25 到 4 倍速播放，并显示帧数和时长。

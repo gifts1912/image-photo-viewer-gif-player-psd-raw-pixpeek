@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7 (2026-12-29)
+
+- Try PixPeek with 5 files for free. Unlock lifetime access for ¥19.9 with a one-time payment. Built-in demos do not count.
+- PixPeek 可免费试用 5 次，内置示例不计次。一次支付 ¥19.9 开通终身会员，无需续费。
+
 ## 0.1.6 (2026-12-29)
 
 - Recheck images being written before reporting a failure. Recognize mislabeled raster images and preview SVG files missing their default namespace.

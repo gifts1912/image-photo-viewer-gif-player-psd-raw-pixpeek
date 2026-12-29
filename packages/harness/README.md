@@ -1,6 +1,6 @@
 # Image Viewer & GIF Player · PixPeek (`dsh-image-photo-viewer-gif-player-psd-raw-pixpeek`)
 
-Click an image file in DeepSeek Harness and it opens in the right sidebar, including formats the built-in preview cannot show. Free.
+Click an image file in DeepSeek Harness and it opens in the right sidebar, including formats the built-in preview cannot show. Try 5 files for free, then pay ¥19.9 once for lifetime access. Built-in examples do not count.
 
 - **Formats**: PSD/PSB, TIFF, AVIF, JPEG XL, camera RAW (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF and more), TGA, DDS, OpenEXR, Radiance HDR, JPEG 2000, QOI, PCX, PNM, plus PNG, JPEG, GIF, WebP, BMP, ICO and SVG. Illustrator `.ai` files saved with PDF compatibility open page by page.
 - **Animations**: GIF, APNG and animated WebP play with pause, frame-by-frame stepping, a frame slider and 0.25x to 4x speed. The frame count and duration are shown.
