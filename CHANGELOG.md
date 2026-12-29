@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 (2026-12-29)
+
+- Retry a temporarily occupied tool name once during a DeepSeek Harness reload and cancel pending registration when the workspace closes.
+
 ## 0.1.4 (2026-12-28)
 
 - Recognize PNG, JPEG, GIF and WebP data in mislabeled files handled by the advanced image decoder. Display the detected format after a successful retry.
