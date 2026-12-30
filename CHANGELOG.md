@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10 - 2026-12-30
+
+- Keep the tool registration retry and improve account recovery after checkout.
+
 ## 0.1.8 (2026-12-29)
 
 - Recheck files during writes and handle mislabeled images. Reduce memory use during image switching. Oversized animations decoded in WebAssembly show a first-frame preview.
